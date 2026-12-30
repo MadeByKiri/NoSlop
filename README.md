@@ -16,6 +16,8 @@
   <a href="https://levyfernandes.carrd.co/">Criador</a>
 </p>
 
+> **⚠️ Aviso:** eu não sou desenvolvedor. Sou editor de vídeo e fiz o NoSlop no vibe coding, pedindo pra uma IA escrever o código. Fiz isso porque estava cansado de ver conteúdo de IA em todas as minhas redes sociais, e resolvi usar a própria IA pra fazer essas coisas sumirem. Funciona pra mim, mas pode ter bugs. Se achar algum, abre uma [issue](https://github.com/MadeByKiri/NoSlop/issues).
+
 ---
 
 ## O que ele faz
