@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/MadeByKiri/NoSlop/raw/main/NoSlop.zip"><b>⬇ Baixar o NoSlop</b></a>
   &nbsp;·&nbsp;
-  <a href="https://madebykiri.github.io/NoSlop/">Site</a>
+  <a href="https://levyfernandes.carrd.co/">Criador</a>
 </p>
 
 ---
@@ -71,3 +71,7 @@ Dica: palavras com `=` na frente só contam escritas exatamente assim, em maiús
 ## Licença
 
 [MIT](LICENSE): pode usar, copiar e modificar à vontade.
+
+---
+
+Feito por **Levy Fernandes**, editor de vídeo. Portfólio: https://levyfernandes.carrd.co/
