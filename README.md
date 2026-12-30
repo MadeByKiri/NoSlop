@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MadeByKiri/NoSlop/releases/latest/download/NoSlop.zip"><b>⬇ Baixar o NoSlop</b></a>
+  <a href="https://github.com/MadeByKiri/NoSlop/raw/main/NoSlop.zip"><b>⬇ Baixar o NoSlop</b></a>
   &nbsp;·&nbsp;
   <a href="https://madebykiri.github.io/NoSlop/">Site</a>
 </p>
@@ -40,7 +40,7 @@ Funciona em: **YouTube, Instagram, Facebook, X (Twitter), TikTok e LinkedIn**.
 
 Funciona no **Edge, Chrome, Brave, Opera** e outros navegadores baseados em Chromium (no computador).
 
-1. [Baixe o NoSlop.zip](https://github.com/MadeByKiri/NoSlop/releases/latest/download/NoSlop.zip) e **extraia** numa pasta que você não vai apagar (ex.: `Documentos\NoSlop`).
+1. [Baixe o NoSlop.zip](https://github.com/MadeByKiri/NoSlop/raw/main/NoSlop.zip) e **extraia** numa pasta que você não vai apagar (ex.: `Documentos\NoSlop`).
 2. Abra a página de extensões:
    - Edge: `edge://extensions`
    - Chrome / Brave / Opera: `chrome://extensions`
