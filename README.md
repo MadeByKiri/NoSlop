@@ -16,7 +16,17 @@
   <a href="https://levyfernandes.carrd.co/">Criador</a>
 </p>
 
-> **⚠️ Aviso:** eu não sou desenvolvedor. Sou editor de vídeo e fiz o NoSlop no vibe coding, pedindo pra uma IA escrever o código. Fiz isso porque estava cansado de ver conteúdo de IA em todas as minhas redes sociais, e resolvi usar a própria IA pra fazer essas coisas sumirem. Funciona pra mim, mas pode ter bugs. Se achar algum, abre uma [issue](https://github.com/MadeByKiri/NoSlop/issues).
+## 💬 Antes de tudo: eu não sou dev
+
+> Sou editor de vídeo, não programador.
+>
+> Cansei de abrir o YouTube, o Instagram ou qualquer outra rede e dar de cara com vídeo feito por IA, anúncio de curso de IA, canal de IA, post sobre IA... em todo lugar.
+>
+> Então fiz o óbvio (ou nem tanto): **usei a própria IA pra fazer a IA sumir.** O NoSlop foi todo feito no *vibe coding*: eu explicava o que queria e a IA escrevia o código.
+>
+> Funciona muito bem pra mim, mas pode ter bugs. Se achar algum, [me avisa por aqui](https://github.com/MadeByKiri/NoSlop/issues). 🙂
+>
+> — **Levy**
 
 ---
 
