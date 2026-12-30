@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>NoSlop</title>
+<style>
+  body { width: 320px; margin: 0; padding: 14px; font: 13px "Segoe UI", sans-serif; color: #222; }
+  h1 { font-size: 16px; margin: 0 0 2px; }
+  .versao { color: #888; font-size: 11px; margin-bottom: 8px; }
+  label.op { display: flex; gap: 8px; align-items: flex-start; margin: 8px 0; cursor: pointer; }
+  .titulo { font-weight: 600; margin: 12px 0 2px; }
+  .ajuda { color: #666; font-size: 11px; margin: 0 0 4px; line-height: 1.4; }
+  textarea { width: 100%; box-sizing: border-box; height: 80px; font: 12px Consolas, monospace; }
+  details { margin-top: 10px; font-size: 12px; }
+  pre { max-height: 160px; overflow: auto; background: #f4f4f4; padding: 6px; font-size: 11px; white-space: pre-wrap; }
+  button { width: 100%; padding: 6px; margin-top: 8px; cursor: pointer; }
+  #status { color: #1a7f37; font-size: 12px; min-height: 16px; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <h1>NoSlop</h1>
+  <div class="versao" id="versao"></div>
+  <label class="op"><input type="checkbox" id="ativo"> Filtro ligado</label>
+  <label class="op"><input type="checkbox" id="perfis"> Mostrar tudo também em perfis e canais que eu abrir</label>
+
+  <div class="titulo">Palavras a mais</div>
+  <div class="ajuda">Uma por linha. Com <b>=</b> na frente só conta escrita exatamente assim (maiúsculas).</div>
+  <textarea id="extras" spellcheck="false"></textarea>
+
+  <div class="titulo">Palavras da lista padrão pra ignorar</div>
+  <div class="ajuda">Se algo que não é de IA estiver sumindo, coloque aqui a palavra culpada (igual está na lista).</div>
+  <textarea id="ignoradas" spellcheck="false"></textarea>
+
+  <div class="titulo">Canais/perfis bloqueados</div>
+  <div class="ajuda">Entram aqui pelo botão direito em um vídeo/post → "NoSlop: esconder este canal/perfil". Pra desbloquear, apague a linha e salve.</div>
+  <textarea id="canais" spellcheck="false"></textarea>
+
+  <button id="salvar">Salvar</button>
+  <div id="status"></div>
+
+  <details>
+    <summary>Ver lista padrão (atualizada pelo Claude)</summary>
+    <pre id="padrao"></pre>
+  </details>
+
+  <script src="palavras.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
